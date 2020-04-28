@@ -19,6 +19,6 @@ The following routes, defined in App, will render components between NavBar and 
 * ``` /boards/new ```
     - ``` BoardForm ```
 * ``` /boards/:boardId ```
-    - ``` boardShow ```
+    - ``` BoardShow ```
 * ``` /boards/:boardId/edit ```
-    - ``` BiardForm ```
+    - ``` BoardForm ```
