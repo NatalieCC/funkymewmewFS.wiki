@@ -23,7 +23,6 @@ boards
 | title      | string      |   not null |
 | user_id |integer      |    not null, indexed, foreign key |
 
-boards_pins
 follows
 column name| data type       | details | 
 | ------------- |:-------------:| -----:|
