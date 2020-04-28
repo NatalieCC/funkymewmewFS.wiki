@@ -8,7 +8,7 @@ Summary: FunkyMew, a Pinterest clone, is a social media application enabling use
 
 ## 2. Profile ()
 
-*Users have a public profile page with their name, boards, and pins
+* Users have a public profile page with their name, boards, and pins
 
 ## 3. Discover feed on home page ()
 ?????????????????????????
