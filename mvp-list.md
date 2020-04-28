@@ -1,4 +1,4 @@
-Summary: FunkyMew, a Pinterest clone, is a social media application enabling users to share and discover ideas through shared images.
+Summary: FunkyMew, a Pinterest clone, is a social media application enabling users to share and discover ideas through images.
 
 ## 1. New account creation, login, and demo login ()
 
