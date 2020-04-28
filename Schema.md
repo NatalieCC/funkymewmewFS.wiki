@@ -15,3 +15,17 @@ Pins
 | id     | integer	 | not null,primary key |
 | title      | string      |   not null |
 | user_id |integer      |    not null, indexed, foreign key |
+
+boards
+| column name        | data type          | details  |
+| ------------- |:-------------:| -----:|
+| id     | integer	 | not null,primary key |
+| title      | string      |   not null |
+| user_id |integer      |    not null, indexed, foreign key |
+
+boards_pins
+column name| data type       | details | 
+| ------------- |:-------------:| -----:|
+| id     | integer | not null,primary key |
+| follower_id      | integer      |   not null, indexed, foreign key |
+| followable_id | 	integer    |   not null, indexed, foreign key |
