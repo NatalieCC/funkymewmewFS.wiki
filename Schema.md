@@ -43,7 +43,7 @@
 * has_many :pins
 * has_many :follows
 
-## `boards_pins`
+## `boards_pins` (joins table)
 | column name        | data type          | details  |
 | ------------- |:-------------:| -----:|
 | `pin_id`    | integer	 | not null,indexed,foreign key |
