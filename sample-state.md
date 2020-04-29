@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     boards: {
@@ -7,7 +8,7 @@
         description: "sweet flower",
         secret: false,
         userId: 7,
-        followerIds: [1, 3, 6],
+        followerIds: Jen said using selector but not sure how to do
       },
       2: {
         id: 2,
@@ -15,7 +16,7 @@
         description: "is it 2 sweet",
         secret: false,
         userId: 11,
-        followerIds: [1, 13],
+        followerIds: Jen said using selector but not sure how to do
       },
     },
     follows: {
@@ -52,8 +53,8 @@
         imageUrl: "",
         boards: [1],
         follows: {
-          followers: [3, 5],
-          followings: [7, 13]
+          followers: Jen said using selector but not sure how to do
+          followings: Jen said using selector but not sure how to do
         }
       },
       13: {
@@ -63,8 +64,8 @@
         imageUrl: "",
         boards: [2],
         follows: {
-          followers: [1, 3],
-          followings: [1, 9, 14]
+          followers:Jen said using selector but not sure how to do
+          followings: Jen said using selector but not sure how to do
         }
       }
     }
@@ -79,3 +80,4 @@
     id: 13
   }
 }
+```
