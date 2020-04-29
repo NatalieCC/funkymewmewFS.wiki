@@ -20,6 +20,7 @@
 | column name        | data type          | details  |
 | ------------- |:-------------:| -----:|
 | id     | integer	 | not null,primary key |
+| title    | text	 | not null|
 | user_id |integer      |    not null, indexed, foreign key |
 |created_at | datetime    |   not null |
 | updated_at | datetime    |   not null |
@@ -37,12 +38,27 @@
 |created_at | datetime    |   not null |
 | updated_at | datetime    |   not null |
 * user_id references users
-* index on user_id
+* index on :user_id
 * belongs_to :user
 * has_many :pins
 * has_many :follows
 
-## `follows`
+## `boards_pins`
+| column name        | data type          | details  |
+| ------------- |:-------------:| -----:|
+| pin_id    | integer	 | not null,indexed,foreign key |
+| board_id     | integer     |   not null,indexed,foreign key |
+|created_at | datetime    |   not null |
+| updated_at | datetime    |   not null |
+
+* pin_id references pins
+* board_id references boards
+* index on :board_id, :pin_id, unique: true
+* belongs_to :pin
+* belongs_to :board
+
+
+## `follows`(might do later)
 column name| data type       | details | 
 | ------------- |:-------------:| -----:|
 | id     | integer | not null,primary key |
