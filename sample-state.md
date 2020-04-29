@@ -52,10 +52,7 @@
         email: "funbb@cool.com",
         imageUrl: "",
         boards: [1],
-        follows: {
-          followers: Jen said using selector but not sure how to do
-          followings: Jen said using selector but not sure how to do
-        }
+        
       },
       13: {
         id: 13,
@@ -63,10 +60,6 @@
         email: "bmuffin@bb.com",
         imageUrl: "",
         boards: [2],
-        follows: {
-          followers:Jen said using selector but not sure how to do
-          followings: Jen said using selector but not sure how to do
-        }
       }
     }
   },
