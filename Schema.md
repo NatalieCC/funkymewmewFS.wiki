@@ -1,4 +1,4 @@
-Users
+## `users`
  column name        | data type          |  details|
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
@@ -16,7 +16,7 @@ Users
 * has_many :follows
 
 
-Pins
+## `pins`
 | column name        | data type          | details  |
 | ------------- |:-------------:| -----:|
 | id     | integer	 | not null,primary key |
@@ -28,7 +28,7 @@ Pins
 * belongs_to :user
 * belongs_to :board
 
-boards
+## `boards`
 | column name        | data type          | details  |
 | ------------- |:-------------:| -----:|
 | id     | integer	 | not null,primary key |
@@ -42,7 +42,7 @@ boards
 * has_many :pins
 * has_many :follows
 
-follows
+## `follows`
 column name| data type       | details | 
 | ------------- |:-------------:| -----:|
 | id     | integer | not null,primary key |
