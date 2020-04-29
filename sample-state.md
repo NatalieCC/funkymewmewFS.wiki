@@ -8,7 +8,6 @@
         description: "sweet flower",
         secret: false,
         userId: 7,
-        followerIds: Jen said using selector but not sure how to do
       },
       2: {
         id: 2,
@@ -16,7 +15,6 @@
         description: "is it 2 sweet",
         secret: false,
         userId: 11,
-        followerIds: Jen said using selector but not sure how to do
       },
     },
     follows: {
@@ -50,16 +48,13 @@
         id: 1,
         username: "funnybunny",
         email: "funbb@cool.com",
-        imageUrl: "",
-        boards: [1],
-        
+        imageUrl: "", 
       },
       13: {
         id: 13,
         username: "breadMuffin",
         email: "bmuffin@bb.com",
         imageUrl: "",
-        boards: [2],
       }
     }
   },
