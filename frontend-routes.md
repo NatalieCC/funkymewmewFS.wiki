@@ -8,6 +8,8 @@ Components are organized as follows:
 The following routes, defined in App, will render components between NavBar and Footer.
 * ``` / ```
     - ``` Main Page ```
+       - ``` PinsIndex ```
+         - ``` PinsIndexItems ```
 * ``` /login ```
     - ``` SessionForm ```
 * ``` /signup ```
