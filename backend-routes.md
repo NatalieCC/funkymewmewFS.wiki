@@ -2,9 +2,9 @@
 * `GET / StaticPagesController#root`
 ## API Endpoints
 ## `users`
-* `GET /api/users/:userId` - return user information with user's boards/pins
+* `GET /api/users/:id` - return user information with user's boards/pins
 * `POST /api/users` - sign up 
-* `PATCH /api/users/:userId` - edit user info
+* `PATCH /api/users/:id` - edit user info
 
 ## `session`
 * `POST /api/session` - log in 
@@ -17,10 +17,10 @@
 * `DELETE /api/boards/:id` - delete a board
 ## `pins`
 * `GET /api/pins` - return all pins 
-* `GET /api/pins/:pinId` - return a pin
+* `GET /api/pins/:id` - return a pin
 * `POST /api/pins` - create new pin
-* `PATCH /api/pins/:pinId` - edit a pin
-* `DELETE /api/pins/:pinId` - delete a pin
+* `PATCH /api/pins/:id` - edit a pin
+* `DELETE /api/pins/:id` - delete a pin
 ## `follows`(might do later)
 * POST 
 * DELETE 
