@@ -6,15 +6,14 @@ Summary: FunkyMew, a Pinterest clone, is a social media application enabling use
 * Users can try out the site with a demo login
 * board and pin creation, are limited unless logged in
 
-## 2. Profile (4/30/20, 2 days)
-
-* Users have a public profile page with their name, boards, and pins
-
-## 3. Pins (5/1/20,2 days)
+## 2. Pins (5/1/20,2 days)
 * Logged in users can create and delete their own pins
 
-## 4. Boards (5/3/20,2 days)
+## 3. Boards (5/3/20,2 days)
 * Logged in users can create, update, and delete their own boards
+## 4. Profile (4/30/20, 2 days)
+
+* Users have a public profile page with their name, boards, and pins
 ## 5. Discover feed on home page (5/5/20,2 day)
 * Logged in users can save pins from their feed to their boards
 ## 6. Production README (5/7/20,1 day)
