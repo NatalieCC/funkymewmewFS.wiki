@@ -10,8 +10,8 @@
 * `POST /api/session` - log in 
 * `DELETE /api/session` - log out 
 ## `boards`
-* `GET /api/boards` - return relevant boards
-* `GET /api/boards/:id` - returns one board
+* `GET /api/users/:user_id/boards` - return relevant boards
+* `GET /api/boards/:id` - returns one board (should i delete this?)
 * `POST /api/boards` - create new board
 * `PATCH /api/boards/:id` - edit a board
 * `DELETE /api/boards/:id` - delete a board
