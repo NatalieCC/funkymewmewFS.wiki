@@ -1,6 +1,6 @@
 Welcome to the funkymewmewFS wiki!
 
-[MMT](https://funkymewmew.herokuapp.com/#/)
+[MewMewTrest](https://funkymewmew.herokuapp.com/#/)
 # Mewterest Design Documents
 
 
